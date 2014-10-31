@@ -14,6 +14,15 @@ Firmware and software from JNHuaMao.cn:
 Related projects:
 * https://github.com/Jialn/HMSoftBLEGatt
 * https://github.com/JianhaiYu/HMSoft-_ios6
+* Wiring up the HM-10 to an Espruino: http://www.espruino.com/Bluetooth+BLE
+* Hook up to an Arduino: http://www.instructables.com/id/How-to-Create-an-Arduino-Compatible-Bluetooth-40-M/step6/Arduino-BT-40-Module-Firmware-Master/
+* Embed a BASIC interpreter: http://hackaday.io/project/2386-bluebasic-basic-for-bluetooth
+* Firmware and other developer resources: https://github.com/nickswalker/ble-dev-kit
+* Open Source Firmware: http://blog.p-dev.net/
+* Use as keyboard/mouse transceiver: https://github.com/rampadc/cc2540-hidKbdM
+
+Links:
+* Firmware upgrade: http://letsmakerobots.com/node/40237
 
 Projekt auf Interoberlin:
 * https://redmine.interoberlin.de/projects/beacons
