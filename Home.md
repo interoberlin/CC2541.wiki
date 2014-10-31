@@ -1,12 +1,17 @@
+BLE SoCs from Texas Instruments:
+* [CC2540](http://www.ti.com/product/CC2540) (older)
+* [CC2541](http://www.ti.com/product/CC2541) (newer)
+
+TI resources:
+* IAR's Embedded Workbench for 8051 microprocessors:http://www.iar.com/Products/Wireless-solutions/Tools-for-TI-wireless/
+* BLE SDK: http://ti.com/ble-stack, http://www.ti.com/tool/ble-stack
+* BLE Wiki: http://ti.com/ble-wiki
+
 Buy:
 * http://www.tinyosshop.com/index.php?route=product/product&path=65_110&product_id=705
 * http://www.tinyosshop.com/datasheet/Tinysine%20Serial%20Bluetooth4%20user%20manual.pdf
 
-Chip from Texas Instruments:
-* CC2540 (older)
-* CC2541 (newer)
-
-Firmware and software from JNHuaMao.cn:
+Shippes with firmware and software from JNHuaMao.cn:
 * http://www.jnhuamao.cn/download_rom_en.asp?id=
 * Software is named "HMSoft"
 * Module is named "HM-10": http://www.blueluminance.com/HM-10-as-iBeacon.pdf
