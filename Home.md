@@ -11,7 +11,7 @@ Buy:
 * http://www.tinyosshop.com/index.php?route=product/product&path=65_110&product_id=705
 * http://www.tinyosshop.com/datasheet/Tinysine%20Serial%20Bluetooth4%20user%20manual.pdf
 
-Shippes with firmware and software from JNHuaMao.cn:
+Ships with firmware and software from JNHuaMao.cn:
 * http://www.jnhuamao.cn/download_rom_en.asp?id=
 * Software is named "HMSoft"
 * Module is named "HM-10": http://www.blueluminance.com/HM-10-as-iBeacon.pdf
