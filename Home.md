@@ -35,6 +35,13 @@ Links:
 Projekt auf Interoberlin:
 * https://redmine.interoberlin.de/projects/beacons
 
+Open source software:
+* https://en.wikipedia.org/wiki/8051_compiler
+* SDCC: https://en.wikipedia.org/wiki/Small_Device_C_Compiler
+* IDE: https://en.wikipedia.org/wiki/MCU_8051_IDE
+* cc1111 (also a 8051): http://keithp.com/blogs/embedded_cpus/
+* s51dude: programmer
+
 Raspberry links:
 * Serial port: http://www.raspberry-projects.com/pi/programming-in-c/uart-serial-port/using-the-uart
 * GPIOs: http://raspberrypiguide.de/howtos/raspberry-pi-gpio-how-to/
