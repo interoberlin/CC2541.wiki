@@ -29,6 +29,12 @@ Related projects:
 * Open Source Firmware: http://blog.p-dev.net/
 * Use as keyboard/mouse transceiver: https://github.com/rampadc/cc2540-hidKbdM
 
+Googled "Open Source BLE stack":
+* https://code.google.com/p/btstack/
+* http://redbearlab.com/blemini/ with "Biscuit" firmware
+** https://github.com/RedBearLab/Biscuit
+* http://www.thegeekstuff.com/2014/07/ti-ble-custom-profile/
+
 Links:
 * Firmware upgrade: http://letsmakerobots.com/node/40237
 
