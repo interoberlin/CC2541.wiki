@@ -9,6 +9,7 @@ TI resources:
 Complaints, that the BLE SDK is non-free and requires non-free software:
 * http://e2e.ti.com/support/wireless_connectivity/f/538/t/136434.aspx?pi310978=1
 * http://e2e.ti.com/support/wireless_connectivity/f/158/p/57743/205380.aspx#205380
+* Software Developer's Guide: http://www.ti.com/lit/ug/swru271f/swru271f.pdf
 
 Buy:
 * http://www.tinyosshop.com/index.php?route=product/product&path=65_110&product_id=705
