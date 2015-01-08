@@ -6,6 +6,7 @@ TI resources:
 * IAR's Embedded Workbench for 8051 microprocessors:http://www.iar.com/Products/Wireless-solutions/Tools-for-TI-wireless/
 * BLE SDK: http://ti.com/ble-stack, http://www.ti.com/tool/ble-stack
 * BLE Wiki: http://ti.com/ble-wiki
+
 Complaints, that the BLE SDK is non-free and requires non-free software:
 * http://e2e.ti.com/support/wireless_connectivity/f/538/t/136434.aspx?pi310978=1
 * http://e2e.ti.com/support/wireless_connectivity/f/158/p/57743/205380.aspx#205380
