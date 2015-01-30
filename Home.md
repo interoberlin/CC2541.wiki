@@ -48,7 +48,7 @@ Open source software:
 * SDCC: https://en.wikipedia.org/wiki/Small_Device_C_Compiler
 * IDE: https://en.wikipedia.org/wiki/MCU_8051_IDE
 * cc1111 (also a 8051): http://keithp.com/blogs/embedded_cpus/
-* s51dude: programmer
+* s51dude: http://tulku.bitbucket.org/s51dude/
 
 Raspberry links:
 * Serial port: http://www.raspberry-projects.com/pi/programming-in-c/uart-serial-port/using-the-uart
